@@ -1,0 +1,4 @@
+*.log
+*.log.1
+# Internal publish checklist - references private paths + strategy; never ship.
+PUBLISH.md

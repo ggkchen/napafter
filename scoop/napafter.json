@@ -1,0 +1,25 @@
+{
+    "version": "1.0.0",
+    "description": "Naps your PC, never your agents - sleeps Windows once every local Claude Code session finishes",
+    "homepage": "https://github.com/jamespotato/napafter",
+    "license": "MIT",
+    "url": "https://github.com/jamespotato/napafter/releases/download/v1.0.0/napafter-1.0.0.zip",
+    "hash": "<SHA256-OF-RELEASE-ZIP>",
+    "bin": [
+        [
+            "arm.cmd",
+            "napafter"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/jamespotato/napafter"
+    },
+    "autoupdate": {
+        "url": "https://github.com/jamespotato/napafter/releases/download/v$version/napafter-$version.zip"
+    },
+    "notes": [
+        "Arm it when you leave: run 'napafter' (or arm.cmd in the install dir).",
+        "First run: try 'napafter -DryRun -IdleMinutes 1 -PollSeconds 10' to watch it think.",
+        "Disarm (close its window) before scoop update."
+    ]
+}
