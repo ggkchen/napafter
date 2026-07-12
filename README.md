@@ -23,7 +23,7 @@ so I wrote it.
 
 **Scoop (recommended — no unblocking needed):**
 ```
-scoop bucket add napafter https://github.com/jamespotato/napafter-bucket
+scoop bucket add napafter https://github.com/ggkchen/napafter-bucket
 scoop install napafter
 ```
 
@@ -33,7 +33,7 @@ first run (Windows marks downloaded scripts):
 Get-ChildItem -Path .\napafter -Recurse | Unblock-File
 ```
 
-**Git:** `git clone https://github.com/jamespotato/napafter` — no unblocking needed.
+**Git:** `git clone https://github.com/ggkchen/napafter` — no unblocking needed.
 
 ## Use
 
